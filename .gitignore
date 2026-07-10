@@ -1,0 +1,5 @@
+# Harbor outputs
+jobs/
+
+# macOS
+.DS_Store
